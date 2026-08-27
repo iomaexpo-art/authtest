@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trámites Digitales Pre</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f5f6f8;
+    }
+
+    button {
+      padding: 16px 28px;
+      border: 0;
+      border-radius: 10px;
+      font-size: 18px;
+      font-weight: 600;
+      cursor: pointer;
+      background: #0066cc;
+      color: #ffffff;
+    }
+
+    button:hover {
+      background: #0057ad;
+    }
+  </style>
+</head>
+<body>
+  <button id="ir-tramites" type="button">Ir a Trámites Digitales Pre</button>
+
+  <script>
+    document.getElementById('ir-tramites').addEventListener('click', function () {
+      window.location.href = 'http://172.16.0.61/TramitesDigitalesPre';
+    });
+  </script>
+</body>
+</html>
